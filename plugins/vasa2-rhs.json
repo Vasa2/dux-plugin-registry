@@ -1,0 +1,25 @@
+{
+  "id": "blacksharkBattery",
+  "name": "RHS",
+  "capabilities": [
+    "dankbar-widget"
+  ],
+  "category": "audio",
+  "repo": "https://github.com/Vasa2/razer-headset-studio",
+  "author": "Vasa2",
+  "description": "Razer Headset Studio — Battery, 7.1 Virtual Surround, Mic DSP & 64-bit EQ for Razer BlackShark & Kraken",
+  "dependencies": [
+    "python3",
+    "pipewire",
+    "wireplumber",
+    "easyeffects",
+    "pactl"
+  ],
+  "compositors": [
+    "any"
+  ],
+  "distro": [
+    "any"
+  ],
+  "screenshot": "https://raw.githubusercontent.com/Vasa2/razer-headset-studio/main/assets/screenshot.png"
+}
